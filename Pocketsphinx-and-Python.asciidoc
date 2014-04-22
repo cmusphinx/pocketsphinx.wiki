@@ -1,1 +1,10 @@
-Pocketsphinx uses http://www.swig.org/[SWIG] that automatically generates python libraries. See https://github.com/cmusphinx/pocketsphinx/tree/master/swig/python/test[swig/python/test] for usage examples.
+Pocketsphinx uses http://www.swig.org/[SWIG] that automatically generates python libraries.
+
+Provide +--with-swig-python+ command-line at configuration step to enable SWIG bindings.
+
+See https://github.com/cmusphinx/pocketsphinx/tree/master/swig/python/test[swig/python/test] for usage examples. Below there is a shell script that shows how to properly setup +PYTHONPATH+ variable. Run it from within the +swig/python/test+ directory.
+
+    #!/bin/sh
+    PYTHONPATH =  ../../../../sphinxbase/swig/python:../../../../sphinxbase/swig/python/.libs
+    PYTHONPATH += :../../python:../../python/.libs
+    PYTHONPATH=$PYTHONPATH /usr/bin/env python $@
