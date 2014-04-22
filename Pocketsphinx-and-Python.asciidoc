@@ -1,4 +1,4 @@
-Pocketsphinx uses http://www.swig.org/[SWIG] that automatically generates python libraries.
+Pocketsphinx uses http://www.swig.org/[SWIG] to generate python library.
 
 Provide +--with-swig-python+ command-line at configuration step to enable SWIG bindings.
 
