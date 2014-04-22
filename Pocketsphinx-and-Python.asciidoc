@@ -1,0 +1,1 @@
+Pocketsphinx uses http://www.swig.org/[SWIG] that automatically generates python libraries. See https://github.com/cmusphinx/pocketsphinx/tree/master/swig/python/test[swig/python/test] for usage examples.
