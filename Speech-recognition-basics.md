@@ -1,11 +1,11 @@
 # Abstract concept
 The process of speech recognition can be divided into several general steps:
 
-1. Audio acquisition.
-2. Audio processing.
-3. Base units search.
-4. Language model search.
-5. Post-processing.
+1. [Audio acquisition](#acquisition)
+2. [Audio processing](#processing).
+3. [Base units search](#base_units).
+4. [Language model search](#language_model).
+5. [Post-processing](#post_processing).
 
 This wiki covers the first four, because the last step is usually carried out by users rather than by the speech recognition system.
 
