@@ -1,5 +1,6 @@
 # Abstract concept
 The process of speech recognition can be divided into several general steps:
+
 1. Audio acquisition.
 2. Audio processing.
 3. Base units search.
