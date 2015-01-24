@@ -38,7 +38,7 @@ Language model is a higher level of recognition. Consider this simple example to
 ## Post-processing
 After a recognition hypothesis was obtained, it can be post-processed to extract additional information or enhance with a new one. Those include but are not limited to:
 * Punctuation.
-* Number parsing: "one two three" -> "123"
+* Number parsing: "one two three" → "123"
 * Token parsing: ""
 * Sentiment analysis.
 * Emotion recognition.
