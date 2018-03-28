@@ -8,7 +8,7 @@ The process of speech recognition can be divided into these general steps:
 3. [Base units search](#base-units).
 4. [Language model search](#language-model).
 5. [Post-processing](#post-processing).
-6. [Related topics[(#related-topics).
+6. [Related topics](#related-topics).
 
 This wiki covers the first four, because the last step is usually carried out by users rather than by the speech recognition system. But before we deep into, it's worth to outline basic components of a typical speech recognition engine and list some special terms.
 
